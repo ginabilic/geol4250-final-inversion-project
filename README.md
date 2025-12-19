@@ -1,7 +1,7 @@
-# TITLE HERE
+#  Seismic Inversion For Lithology Identification - McMurray Oil Sands
 
-## Short Description HERE:
-
+## Description:
+Setup of synthetic wells, forward model to generate synthetic seismic, and inversion from "noisy" synthetic seismic back to identifying lithologies in wells.
 
 ## Installation Instructions:
 **Create Conda env:**
